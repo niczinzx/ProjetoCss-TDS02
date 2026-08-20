@@ -1,0 +1,58 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.tabUm {
+    background-color: #d58025;
+    width: min-content;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5%;
+}
+
+h1{
+    margin: 5%;
+    font-size: 5em;
+}
+
+table{
+    border-collapse: collapse;
+    text-align: center;
+}
+
+img{
+    width: 20px;
+    height: 20px;
+}
+
+table tbody tr td:first-child {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Titulo TH */
+thead tr th{
+    background-color: #f4f4f4;
+    padding: 5px;
+    padding-right: 2em;
+}
+
+/* Corpo TD */
+td{
+    color: #f4f4f4;
+    padding: 1em;
+}
+
+tbody tr:nth-child(2n){
+    background-color: #de9e59;
+}

@@ -1,0 +1,12 @@
+.porc{
+    height: 200px;
+    width: 50%;
+    background-color: antiquewhite;
+}
+
+.px{
+    height: 100px;
+    width: 500px;
+    background-color: antiquewhite;
+    margin-top: 10px;
+}

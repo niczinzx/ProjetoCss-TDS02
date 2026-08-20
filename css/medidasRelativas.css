@@ -1,0 +1,35 @@
+html{
+    font-size: 16px;
+}
+
+.conteudo-principal{
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* A section vai ocupar 50% do seu container principal*/
+
+.container-porcentagem{
+    width: 50%;
+    background-color: #f9f9f9;
+    padding: 2rem;
+}
+
+.caixa-fontes{
+    font-size: 20px;
+    background-color: azure;
+}
+
+/* rem: multiplica o valor da raiz (1.5 * 16px = 24px) */
+
+.texto-rem{
+    font-size: 1.5rem;
+    color: #0066cc;
+}
+
+/* em: Multiplica o valor do pai imediato (1.5 * 20px = 30px)*/
+
+.texto-em{
+    font-size: 1.5em;
+    color: #008844;
+}

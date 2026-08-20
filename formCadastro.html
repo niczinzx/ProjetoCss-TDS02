@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+    <link rel="stylesheet" href="css/styleTeste.css">
+</head>
+
+<body>
+
+    <h1>Formulário de Cadastro</h1>
+
+    <form action="#" method="get">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Insira seu nome" required autofocus maxlength="50">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Insira seu email" required maxlength="50">
+
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" placeholder="Insira sua senha" required maxlength="20">
+
+        <label for="estado">Estado:</label>
+        <select id="estado" name="estado" required>
+            <option value="">Selecione um estado</option>
+            <option value="ac">Acre</option>
+            <option value="al">Alagoas</option>
+            <option value="ap">Amapá</option>
+            <option value="am">Amazonas</option>
+            <option value="ba">Bahia</option>
+            <option value="ce">Ceará</option>
+            <option value="df">Distrito Federal</option>
+            <option value="es">Espírito Santo</option>
+            <option value="go">Goiás</option>
+            <option value="ma">Maranhão</option>
+            <option value="mt">Mato Grosso</option>
+            <option value="ms">Mato Grosso do Sul</option>
+            <option value="mg">Minas Gerais</option>
+            <option value="pa">Pará</option>
+            <option value="pb">Paraíba</option>
+            <option value="pr">Paraná</option>
+            <option value="pe">Pernambuco</option>
+            <option value="pi">Piauí</option>
+            <option value="rj">Rio de Janeiro</option>
+            <option value="rn">Rio Grande do Norte</option>
+            <option value="rs">Rio Grande do Sul</option>
+            <option value="ro">Rondônia</option>
+            <option value="rr">Roraima</option>
+            <option value="sc">Santa Catarina</option>
+            <option value="sp">São Paulo</option>
+            <option value="se">Sergipe</option>
+            <option value="to">Tocantins</option>
+        </select>
+
+        <label for="area">Área de Interesse:</label>
+        <input type="checkbox" id="tec"><label for="tec">Tecnologia</label>
+        <input type="checkbox" id="esp"><label for="esp">Esporte</label>
+        <input type="checkbox" id="art"><label for="art">Artes</label>
+        <input type="checkbox" id="cul"><label for="cul">Cultura</label>
+
+        <label for="formPag">Seleciona a forma de pagamento:</label>
+        <input type="radio" id="cartao" name="formPag" value="cartao"><label for="cartao">Cartão de Crédito</label>
+        <input type="radio" id="boleto" name="formPag" value="boleto"><label for="boleto">Boleto</label>
+        <input type="radio" id="pix" name="formPag" value="pix"><label for="pix">Pix</label>
+
+        <input type="submit" value="Enviar" class="btn">
+        <input type="reset" value="Limpar" class="btn">
+
+    </form>
+
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(../img/sela.jpg);
+    background-size: cover; 
+    padding: 30px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #dad9d9;
+    margin-bottom: 25px;
+}
+
+/* Formulário */
+form {
+    background-color: rgba(255, 255, 255, 0.39);
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #dad9d9;
+}
+
+/* Campos de texto, senha, email e select */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Efeito ao selecionar o campo */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+select:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Checkbox e Radio */
+input[type="checkbox"],
+input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+/* Labels dos checkbox e radio */
+input[type="checkbox"]+label,
+input[type="radio"]+label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+/* Botões */
+.btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+/* Hover dos botões */
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Botão Limpar */
+input[type="reset"] {
+    background-color: #dc3545;
+}
+
+input[type="reset"]:hover {
+    background-color: #b02a37;
+}

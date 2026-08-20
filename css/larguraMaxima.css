@@ -1,0 +1,19 @@
+.div1{
+    max-width: 500px;
+    background-color: #ccc;
+    padding: 10px;
+}
+
+.div2{
+    margin-top: 20px;
+    width: 500px;
+    background-color: #ccc;
+    padding: 10px;
+}
+
+.div3{
+    width: 100%;
+    max-width: 900px;
+    padding: 10px;
+    background-color: #ccc;
+}
